@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/holda/WebstormProjects/bases2front/app/not-found.tsx"],"sourcesContent":["'use client';\r\nimport Link from 'next/link';\r\n\r\nexport default function NotFoundPage() {\r\n    return (\r\n        <div className=\"flex min-h-screen items-center justify-center bg-slate-50\">\r\n            <div className=\"text-center\">\r\n                <h1 className=\"mb-4 text-6xl font-bold text-slate-900\">404</h1>\r\n                <p className=\"mb-8 text-xl text-slate-600\">Page not found</p>\r\n                <Link href=\"/\" className=\"rounded bg-blue-600 px-6 py-2 text-white hover:bg-blue-700\">\r\n                    Go Home\r\n                </Link>\r\n            </div>\r\n        </div>\r\n    );\r\n}"],"names":[],"mappings":";;;;;AACA;AADA;;;AAGe,SAAS;IACpB,qBACI,8OAAC;QAAI,WAAU;kBACX,cAAA,8OAAC;YAAI,WAAU;;8BACX,8OAAC;oBAAG,WAAU;8BAAyC;;;;;;8BACvD,8OAAC;oBAAE,WAAU;8BAA8B;;;;;;8BAC3C,8OAAC,uKAAI;oBAAC,MAAK;oBAAI,WAAU;8BAA6D;;;;;;;;;;;;;;;;;AAMtG"}}]
+}
